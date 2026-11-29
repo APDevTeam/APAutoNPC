@@ -21,7 +21,7 @@ dependencies {
     compileOnly("net.citizensnpcs:citizensapi:+")
     compileOnly(files("libs/dtlTraders.jar"))
     compileOnly("com.github.MilkBowl:VaultAPI:1.7.1")
-    api("com.sk89q.worldguard:worldguard-bukkit:7.0.10")
+    api("com.sk89q.worldguard:worldguard-bukkit:7.0.21")
 }
 
 group = "net.apdevteam.apautonpc"
