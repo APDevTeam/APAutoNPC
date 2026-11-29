@@ -19,6 +19,7 @@ out/
 *.ctxt
 
 # Package Files #
+*.jar
 *.war
 *.nar
 *.ear
@@ -111,8 +112,6 @@ buildNumber.properties
 
 # Common working directory
 run/
-backups/
-.vscode*
 
 ### GitHub example for gradle
 .gradle
